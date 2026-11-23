@@ -40,6 +40,7 @@ unofficial.
 
 [Website](https://playhorizon.dev) · [Mods](https://playhorizon.dev/mods) · [Discord](https://discord.gg/playhorizon) ·
 [Modding Book](https://github.com/horizon-rust/horizon/tree/main/docs/modding/src) ·
-[Contributing](https://github.com/horizon-rust/horizon/blob/main/CONTRIBUTING.md)
+[Contributing](https://github.com/horizon-rust/horizon/blob/main/CONTRIBUTING.md) ·
+[Open Collective](https://opencollective.com/horizonrust)
 
 > Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
