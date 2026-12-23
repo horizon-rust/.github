@@ -1,6 +1,6 @@
 # Horizon
 
-Minecraft: Java Edition 26.3, rewritten in Rust: a native game that reads the same worlds, follows the same rules and
+Minecraft: Java Edition 26.4.1, rewritten in Rust: a native game that reads the same worlds, follows the same rules and
 generates the same terrain as the Java game, checked against it by differential harnesses. Free, open source and
 unofficial.
 
